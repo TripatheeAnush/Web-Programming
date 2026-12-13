@@ -8,11 +8,17 @@ This repository contains my Web Programming assignments and lab tasks.
 Web-Programming/
 │
 ├── Chapter-1/
-│   └── Task-01-Login-Signup-Form/
-│       ├── index.html
-│       ├── signup.html
-│       ├── styles.css
-│       └── Task-1 Documentation.docx
+│   ├── Task-01-Login-Signup-Form/
+│   │   ├── index.html
+│   │   ├── signup.html
+│   │   ├── styles.css
+│   │   └── Task-1 Documentation.docx
+│   │
+│   └── Task-02-Create a Frontend Design/
+│       ├── login.html
+│       ├── style.css
+│       └── image/
+│           └── cyclist.png
 │
 └── README.md
 ```
@@ -34,3 +40,19 @@ A basic Login and Sign-Up form created using HTML and CSS.
 - Separate sign-up page.
 - Links to navigate between the login and sign-up pages.
 - Shared CSS styling for both pages.
+
+### Task 2: Create a Frontend Design
+
+A frontend login page designed using HTML and CSS.
+
+**Files:**
+- `login.html` – Main login page.
+- `style.css` – External CSS file for styling.
+- `image/cyclist.png` – Image used in the frontend design.
+
+**Features:**
+- Login form with email and password fields.
+- Remember Me and Forgot Password options.
+- Login and Sign-Up buttons.
+- Social login links.
+- Navigation bar and cyclist image.
