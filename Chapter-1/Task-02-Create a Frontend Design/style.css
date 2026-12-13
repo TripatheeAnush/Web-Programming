@@ -1,0 +1,159 @@
+
+/* General styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Main container */
+.container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Left side */
+.left {
+    width: 47%;
+    padding: 70px 6%;
+    background-color: white;
+}
+
+.logo {
+    color: royalblue;
+    margin-bottom: 95px;
+}
+
+h1 {
+    color: royalblue;
+    font-size: 32px;
+    line-height: 1.6;
+}
+
+.welcome {
+    color: grey;
+    margin-bottom: 35px;
+}
+
+/* Form */
+form {
+    width: 100%;
+}
+
+/* Email section */
+.email {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: mediumpurple;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+form > input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid lightgrey;
+    font-size: 15px;
+}
+
+/* Remember me and forgot password */
+.options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+.options label {
+    color: dimgray;
+}
+
+.options input {
+    width: auto;
+}
+
+.options a {
+    color: dimgray;
+    text-decoration: none;
+}
+
+/* Buttons */
+.buttons {
+    display: flex;
+    gap: 25px;
+    margin-top: 65px;
+}
+
+button {
+    padding: 14px 35px;
+    background-color: royalblue;
+    color: white;
+    border: 1px solid royalblue;
+    cursor: pointer;
+}
+
+.signup {
+    background-color: white;
+    color: royalblue;
+}
+
+/* Button hover */
+button:hover {
+    background-color: navy;
+    color: white;
+}
+
+/* Social links */
+.social {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 75px;
+    font-size: 14px;
+    color: dimgray;
+}
+
+.social a {
+    color: rgb(108, 82, 194);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Right side */
+.right {
+    width: 53%;
+    background-color: whitesmoke;
+    padding: 70px 8%;
+}
+
+/* Navigation bar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 100px;
+}
+
+nav a {
+    color: dimgray;
+    text-decoration: none;
+    font-size: 20px;
+}
+
+/* Blue line below active navigation link */
+nav .active {
+    border-bottom: 2px solid royalblue;
+    padding-bottom: 8px;
+}
+
+/* Image */
+.right img {
+    display: block;
+    width: 90%;
+    max-width: 600px;
+    margin: 70px auto;
+}
