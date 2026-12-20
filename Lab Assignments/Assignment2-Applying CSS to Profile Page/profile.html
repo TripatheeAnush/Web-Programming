@@ -1,0 +1,167 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anush Tripathee - Student Profile</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header id="top">
+        <h1>Anush Tripathee</h1>
+        <p>Computer Engineering student who loves building things for the web</p>
+
+        <nav>
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#interests">Interests</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- About Section -->
+        <section id="about">
+            <h2>About Me</h2>
+            <img src="./images/photo.jpeg" alt="Photo of Anush Tripathee" width="150">
+
+            <p>I am a third-year computer engineering student based in Kathmandu. I enjoy solving problems with code and I am learning web development this semester. I like to listen to music and play games in my free time.</p>
+
+            <p>
+                Visit <a href="https://www.w3schools.com/" target="_blank" rel="noopener">W3Schools</a>, my favourite place to learn HTML.
+            </p>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education">
+            <h2>Education</h2>
+
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Level</th>
+                        <th>Institution</th>
+                        <th>Year</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Bachelor (Ongoing)</td>
+                        <td>ACEM</td>
+                        <td>2024 - present</td>
+                    </tr>
+
+                    <tr>
+                        <td>+2 Science</td>
+                        <td>GSS</td>
+                        <td>2021 - 2023</td>
+                    </tr>
+
+                    <tr>
+                        <td>SEE</td>
+                        <td>Paragon Public School</td>
+                        <td>2020</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Interests Section -->
+        <section id="interests">
+            <h2>Interests and Goals</h2>
+
+            <div class="interests-container">
+
+                <div class="interest-box">
+                    <h3>My Hobbies</h3>
+                    <ul>
+                        <li>Playing videogames</li>
+                        <li>Watching series and animes</li>
+                        <li>Listening to music</li>
+                        <li>Reading books</li>
+                    </ul>
+                </div>
+
+                <div class="interest-box">
+                    <h3>My Goals This Semester</h3>
+                    <ol>
+                        <li>Pass the semester with good grades</li>
+                        <li>Learn JavaScript</li>
+                        <li>Build my portfolio website</li>
+                    </ol>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact">
+            <h2>Contact Me</h2>
+
+            <form action="#" method="post">
+                <label for="fullname">Full name:</label>
+                <input type="text" id="fullname" name="fullname" required>
+                <br><br>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+                <br><br>
+
+                <label for="phone">Phone (10 digits):</label>
+                <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" maxlength="10" required>
+                <br><br>
+
+                <fieldset>
+                    <legend>Gender</legend>
+                    <input type="radio" id="male" name="gender" value="male">
+                    <label for="male">Male</label>
+
+                    <input type="radio" id="female" name="gender" value="female">
+                    <label for="female">Female</label>
+
+                    <input type="radio" id="other" name="gender" value="other">
+                    <label for="other">Other</label>
+                </fieldset>
+                <br>
+
+                <label for="program">Program:</label>
+                <select id="program" name="program" required>
+                    <option value="">-- Select --</option>
+                    <option value="computer">Computer Engineering</option>
+                    <option value="electronics">Electronics Engineering</option>
+                    <option value="software">Software Engineering</option>
+                </select>
+                <br><br>
+
+                <fieldset>
+                    <legend>Interests</legend>
+                    <input type="checkbox" id="web" name="interests" value="web">
+                    <label for="web">Web development</label>
+
+                    <input type="checkbox" id="ai" name="interests" value="ai">
+                    <label for="ai">AI</label>
+
+                    <input type="checkbox" id="networks" name="interests" value="networks">
+                    <label for="networks">Networks</label>
+                </fieldset>
+                <br>
+
+                <label for="message">Message:</label>
+                <br>
+                <textarea id="message" name="message" rows="5" cols="30"></textarea>
+                <br><br>
+
+                <button type="submit">Send</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Anush Tripathee | <a href="#top">Back to top</a></p>
+    </footer>
+
+</body>
+</html>

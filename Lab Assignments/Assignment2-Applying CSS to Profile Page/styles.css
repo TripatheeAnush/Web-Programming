@@ -1,0 +1,157 @@
+/* Applies border-box to all elements */
+* {
+    box-sizing: border-box;
+}
+
+/* Sets the font and background of the page */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: lavender;
+    color: #333333;
+    margin: 0;
+}
+
+/* Styles the header */
+header {
+    background-color: navy;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Sets heading sizes and colours */
+h1 {
+    font-size: 32px;
+}
+
+h2 {
+    color: navy;
+}
+
+/* Arranges navigation links in a row */
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+/* Styles navigation links */
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 5px;
+}
+
+/* Changes link colour on hover */
+nav a:hover {
+    color: yellow;
+}
+
+/* Centres the main content */
+main {
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 10px;
+    gap: 15px;
+}
+
+/* Styles each section like a card */
+section {
+    background-color: white;
+    border: 1px solid lightgrey;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 5px;
+    flex: 1 1 400px;
+}
+
+/* Changes the card border on hover */
+section:hover {
+    border-color: navy;
+}
+
+/* Makes the profile image round */
+#about img {
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* Arranges hobbies and goals side by side */
+.interests-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* Gives space to both lists */
+.interest-box {
+    flex: 1;
+}
+
+/* Styles the education table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+/* Adds borders and spacing to table cells */
+th, td {
+    border: 1px solid grey;
+    padding: 8px;
+    text-align: left;
+}
+
+/* Styles the table heading */
+th {
+    background-color: navy;
+    color: white;
+}
+
+/* Styles form fields */
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select,
+textarea {
+    padding: 8px;
+    border: 1px solid grey;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+/* Changes the border when a field is selected */
+input:focus, select:focus, textarea:focus {
+    border: 2px solid navy;
+    outline: none;
+}
+
+/* Styles the Send button */
+button {
+    background-color: navy;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Changes button colour on hover */
+button:hover {
+    background-color: darkblue;
+}
+
+/* Styles the footer */
+footer {
+    background-color: lightsteelblue;
+    text-align: center;
+    padding: 10px;
+}
+
+/* Adjusts navigation on smaller screens */
+@media (max-width: 600px) {
+    nav {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+}

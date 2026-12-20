@@ -13,8 +13,14 @@ Web-Programming/
 │       └── Task-02-Create a Frontend Design/
 │
 ├── Lab Assignments/
-│   └── Assignment-1-Student Profile Page/
+│   ├── Assignment1-Student Profile Page/
+│   │   ├── profile.html
+│   │   └── images/
+│   │       └── photo.jpeg
+│   │
+│   └── Assignment2-Applying CSS to Profile Page/
 │       ├── profile.html
+│       ├── style.css
 │       └── images/
 │           └── photo.jpeg
 │
@@ -29,4 +35,4 @@ Web-Programming/
 
 ### Lab Assignments
 - **Assignment 1: Student Profile Page** – A basic student profile page created using HTML.
-
+- **Assignment 2: Applying CSS to Profile Page** – Styled the student profile page using CSS, including layouts, colours, forms, and responsive design.
