@@ -1,0 +1,35 @@
+/* Applies box sizing to all elements */
+* {
+  box-sizing: border-box;
+}
+
+/* Sets the default webpage style */
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  cursor: none;
+}
+
+/* Divides the screen into four equal parts */
+.container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  height: 100vh;
+}
+
+/* Sets the initial color of all sections */
+.part {
+  background: white;
+}
+
+/* Styles the emoji cursor */
+#emojiCursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  font-size: 28px;
+  pointer-events: none;
+  z-index: 10;
+  transform: translate(-50%, -50%);
+}

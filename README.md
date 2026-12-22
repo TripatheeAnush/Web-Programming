@@ -24,6 +24,16 @@ Web-Programming/
 │       └── images/
 │           └── photo.jpeg
 │
+├── Login Popup/
+│   ├── index.html
+│   ├── styles.css
+│   └── script.js
+│
+├── Four Quadrant Color Change/
+│   ├── index.html
+│   ├── style.css
+│   └── script.js
+│
 └── README.md
 ```
 
@@ -36,3 +46,9 @@ Web-Programming/
 ### Lab Assignments
 - **Assignment 1: Student Profile Page** – A basic student profile page created using HTML.
 - **Assignment 2: Applying CSS to Profile Page** – Styled the student profile page using CSS, including layouts, colours, forms, and responsive design.
+
+### Login Popup
+- A simple login popup that opens from a navigation bar and closes when clicking outside.
+
+### Four Quadrant Color Change
+- A webpage divided into four sections that change colours when hovered over, with a custom emoji cursor.
