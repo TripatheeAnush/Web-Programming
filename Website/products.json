@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "name": "BYTE Phantom Gaming PC",
+    "category": "PC",
+    "description": "Ryzen 5, RTX 4060, 16GB RAM",
+    "price": 145000,
+    "image": "https://images.unsplash.com/photo-1587202372775-e229f172b9d7?w=600"
+  },
+  {
+    "id": 2,
+    "name": "BYTE Shadow Gaming PC",
+    "category": "PC",
+    "description": "Ryzen 7, RTX 4070, 32GB RAM",
+    "price": 235000,
+    "image": "https://images.unsplash.com/photo-1593640408182-31c70c8268f5?w=600"
+  },
+  {
+    "id": 3,
+    "name": "BYTE Starter PC",
+    "category": "PC",
+    "description": "Intel i5, GTX 1660, 16GB RAM",
+    "price": 85000,
+    "image": "https://images.unsplash.com/photo-1587202372634-32705e3bf49c?w=600"
+  },
+  {
+    "id": 4,
+    "name": "NVIDIA RTX 4060",
+    "category": "Parts",
+    "description": "8GB graphics card",
+    "price": 52000,
+    "image": "https://images.unsplash.com/photo-1591488320449-011701bb6704?w=600"
+  },
+  {
+    "id": 5,
+    "name": "AMD Ryzen 7 5800X",
+    "category": "Parts",
+    "description": "8-core desktop processor",
+    "price": 32000,
+    "image": "https://images.unsplash.com/photo-1555617981-dac3880eac6e?w=600"
+  },
+  {
+    "id": 6,
+    "name": "Corsair 16GB RAM",
+    "category": "Parts",
+    "description": "DDR4 memory kit",
+    "price": 9500,
+    "image": "https://images.unsplash.com/photo-1562976540-1502c2145186?w=600"
+  },
+  {
+    "id": 7,
+    "name": "Samsung 1TB SSD",
+    "category": "Parts",
+    "description": "Fast NVMe storage",
+    "price": 12500,
+    "image": "https://images.unsplash.com/photo-1597872200969-2b65d56bd16b?w=600"
+  },
+  {
+    "id": 8,
+    "name": "PlayStation 5",
+    "category": "Console",
+    "description": "Sony gaming console",
+    "price": 85000,
+    "image": "https://images.unsplash.com/photo-1606813907291-d86efa9b94db?w=600"
+  },
+  {
+    "id": 9,
+    "name": "Xbox Series X",
+    "category": "Console",
+    "description": "Microsoft gaming console",
+    "price": 82000,
+    "image": "https://images.unsplash.com/photo-1621259182978-fbf93132d53d?w=600"
+  },
+  {
+    "id": 10,
+    "name": "Nintendo Switch OLED",
+    "category": "Console",
+    "description": "Portable gaming console",
+    "price": 48000,
+    "image": "https://images.unsplash.com/photo-1578303512597-81e6cc155b3e?w=600"
+  },
+  {
+    "id": 11,
+    "name": "Gaming Keyboard",
+    "category": "Accessories",
+    "description": "RGB mechanical keyboard",
+    "price": 6500,
+    "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=600"
+  },
+  {
+    "id": 12,
+    "name": "Gaming Headset",
+    "category": "Accessories",
+    "description": "Over-ear gaming headset",
+    "price": 4500,
+    "image": "https://images.unsplash.com/photo-1599669454699-248893623440?w=600"
+  }
+]

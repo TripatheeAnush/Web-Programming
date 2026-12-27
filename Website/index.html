@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BYTE | PC & Console Store</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Map bare Three.js imports to CDN modules for script.js -->
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+          "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <!-- DOM header -->
+    <header class="header" id="top">
+      <a href="#top" class="logo">BYTE<span>.</span></a>
+      <div class="header-actions">
+        <button id="themeBtn" class="icon-btn" type="button">☀</button>
+        <button id="cartBtn" class="icon-btn" type="button">
+          Cart (<span id="cartCount">0</span>)
+        </button>
+        <!-- Hamburger menu button -->
+        <button
+          id="menuBtn"
+          class="menu-btn"
+          type="button"
+          aria-label="Toggle menu"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Hamburger menu drawer (DOM) -->
+    <nav id="navMenu" class="nav-menu">
+      <a href="#top">Home</a>
+      <a href="#shop">Shop</a>
+      <a href="#wheel">Discount Wheel</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+      <!-- Hero: headline copy on the left, interactive 3D PC stage on the right -->
+      <section class="hero">
+        <div class="hero-text">
+          <p class="eyebrow">YOUR NEXT LEVEL STARTS HERE</p>
+          <h1>Build your<br />gaming setup.</h1>
+          <p>
+            Gaming PCs, components and consoles. Everything you need in one
+            place.
+          </p>
+          <a href="#shop" class="main-btn">Explore products</a>
+        </div>
+
+        <div class="pc-stage">
+          <!-- Three.js renders the 3D PC inside #pcViewport -->
+          <div id="pcViewport" class="pc-viewport"></div>
+          <div class="pc-bar">
+            <!-- RGB color presets controlled via data-color -->
+            <div class="rgb-swatches" id="rgbSwatches">
+              <button
+                type="button"
+                data-color="#b8ff1a"
+                class="active"
+                style="background: #b8ff1a"
+                aria-label="Lime"
+              ></button>
+              <button
+                type="button"
+                data-color="#b78bfa"
+                style="background: #b78bfa"
+                aria-label="Violet"
+              ></button>
+              <button
+                type="button"
+                data-color="#06b6d4"
+                style="background: #06b6d4"
+                aria-label="Cyan"
+              ></button>
+              <button
+                type="button"
+                data-color="#ec4899"
+                style="background: #ec4899"
+                aria-label="Rose"
+              ></button>
+              <button
+                type="button"
+                data-color="#f97316"
+                style="background: #f97316"
+                aria-label="Amber"
+              ></button>
+            </div>
+            <!-- 3D scene playback and camera controls -->
+            <div class="pc-btns">
+              <button id="togglePower" type="button">On</button>
+              <button id="toggleSpin" type="button">Pause</button>
+              <button id="toggleGlass" type="button">Glass</button>
+              <button id="resetCam" type="button">Reset</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="shop section" id="shop">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">OUR COLLECTION</p>
+            <h2>Find your gear.</h2>
+          </div>
+          <input
+            type="search"
+            id="searchInput"
+            placeholder="Search products..."
+          />
+        </div>
+
+        <div class="shop-controls">
+          <div class="categories">
+            <button
+              class="category-btn active"
+              type="button"
+              data-category="All"
+            >
+              All
+            </button>
+            <button class="category-btn" type="button" data-category="PC">
+              Prebuilt PCs
+            </button>
+            <button class="category-btn" type="button" data-category="Parts">
+              PC Parts
+            </button>
+            <button class="category-btn" type="button" data-category="Console">
+              Consoles
+            </button>
+            <button
+              class="category-btn"
+              type="button"
+              data-category="Accessories"
+            >
+              Accessories
+            </button>
+          </div>
+          <select id="sortSelect">
+            <option value="default">Sort by</option>
+            <option value="low">Price: Low to High</option>
+            <option value="high">Price: High to Low</option>
+          </select>
+        </div>
+
+        <!-- Replaced dynamically by script.js via AJAX/DOM -->
+        <div id="productGrid" class="product-grid">
+          <p>Loading products...</p>
+        </div>
+      </section>
+
+      <!-- Spin-to-win discount wheel with cooldown reset control -->
+      <section class="wheel-section section" id="wheel">
+        <div class="wheel-info">
+          <p class="eyebrow">A LITTLE EXTRA FOR YOU</p>
+          <h2>Try your luck.</h2>
+          <p>Spin the wheel and win a discount on your order.</p>
+          <p id="wheelResult" class="wheel-result">
+            Your discount will appear here.
+          </p>
+          <div class="wheel-controls">
+            <button id="spinBtn" class="main-btn" type="button">
+              SPIN THE WHEEL
+            </button>
+            <button id="resetTimerBtn" class="reset-btn" type="button">
+              RESET TIMER
+            </button>
+          </div>
+          <p id="spinStatus" class="small-text">Ready to spin!</p>
+        </div>
+
+        <div class="wheel-wrap">
+          <div class="wheel-pointer"></div>
+          <div id="discountWheel" class="discount-wheel">
+            <span class="reward">5%</span><span class="reward">10%</span>
+            <span class="reward">15%</span><span class="reward">20%</span>
+            <span class="reward">10%</span><span class="reward">5%</span>
+          </div>
+          <div class="wheel-center">BYTE</div>
+        </div>
+      </section>
+
+      <!-- Store overview -->
+      <section class="about section" id="about">
+        <p class="eyebrow">ABOUT BYTE</p>
+        <h2>Made for people who love tech.</h2>
+        <p>
+          BYTE is a PC and console store offering gaming systems, computer
+          components and accessories at competitive prices.
+        </p>
+      </section>
+
+      <!-- Support details and validated inquiry form -->
+      <section class="contact section" id="contact">
+        <div>
+          <p class="eyebrow">GET IN TOUCH</p>
+          <h2>Need a hand?</h2>
+          <p>
+            Have a question about a product or your order? Send us a message.
+          </p>
+          <p>Email: anushtripathee123@gmail.com</p>
+          <p>Phone: 9800000000</p>
+        </div>
+        <form id="contactForm">
+          <input
+            type="text"
+            id="customerName"
+            placeholder="Your name"
+            required
+          />
+          <input
+            type="email"
+            id="customerEmail"
+            placeholder="Your email"
+            required
+          />
+          <input
+            type="tel"
+            id="customerPhone"
+            placeholder="10-digit phone number"
+            pattern="[0-9]{10}"
+            maxlength="10"
+            required
+          />
+          <textarea
+            id="customerMessage"
+            placeholder="Your message"
+            required
+          ></textarea>
+          <button class="main-btn" type="submit">Send message</button>
+          <p id="contactStatus" class="small-text"></p>
+        </form>
+      </section>
+    </main>
+
+    <!-- Slide-out shopping cart drawer (DOM) -->
+    <aside id="cartPanel" class="cart-panel">
+      <div class="cart-heading">
+        <h2>Your Cart</h2>
+        <button id="closeCart" class="close-btn" type="button">×</button>
+      </div>
+      <!-- Cart line items injected by script.js -->
+      <div id="cartItems"></div>
+      <div class="cart-bottom">
+        <p>Discount: <span id="cartDiscount">रु. 0</span></p>
+        <h3>Total: <span id="cartTotal">रु. 0</span></h3>
+        <button id="checkoutBtn" class="main-btn" type="button">
+          Place demo order
+        </button>
+      </div>
+    </aside>
+
+    <!-- Notification banner for cart/wheel/form feedback -->
+    <div id="toast" class="toast"></div>
+
+    <footer>
+      <a href="#top" class="logo">BYTE<span>.</span></a>
+      <p>© 2026 BYTE. All rights reserved.</p>
+    </footer>
+
+    <!-- Main application entry point (ES module) -->
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
