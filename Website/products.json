@@ -1,98 +1,109 @@
 [
   {
     "id": 1,
-    "name": "BYTE Phantom Gaming PC",
+    "name": "ASUS ROG RGB Gaming Desktop",
     "category": "PC",
-    "description": "Ryzen 5, RTX 4060, 16GB RAM",
     "price": 145000,
-    "image": "https://images.unsplash.com/photo-1587202372775-e229f172b9d7?w=600"
+    "badge": "RGB GAMING PC",
+    "description": "A powerful prebuilt gaming desktop featuring a tempered-glass side panel, RGB cooling fans and a dedicated graphics card.",
+    "image":"https://th-test-11.slatic.net/p/06d061e0f868089060dff6a245413e4c.jpg"
   },
   {
     "id": 2,
-    "name": "BYTE Shadow Gaming PC",
+    "name": "CyberPower RGB Gaming Desktop",
     "category": "PC",
-    "description": "Ryzen 7, RTX 4070, 32GB RAM",
     "price": 235000,
-    "image": "https://images.unsplash.com/photo-1593640408182-31c70c8268f5?w=600"
+    "badge": "HIGH PERFORMANCE",
+    "description": "A premium gaming tower with RGB fans, glass side panels and a high-performance gaming configuration.",
+    "image": "https://i5.walmartimages.com/asr/9bd63182-c7c8-49bd-9035-b44b9213e87e.1325378a1ddd86a56284c2be7b2f4ef6.png?odnBg=FFFFFF&odnHeight=768&odnWidth=768"
   },
   {
     "id": 3,
-    "name": "BYTE Starter PC",
+    "name": "RGB Mid-Tower Gaming Desktop",
     "category": "PC",
-    "description": "Intel i5, GTX 1660, 16GB RAM",
-    "price": 85000,
-    "image": "https://images.unsplash.com/photo-1587202372634-32705e3bf49c?w=600"
+    "price": 185000,
+    "badge": "BEST SELLER",
+    "description": "A stylish mid-tower prebuilt with multiple RGB fans, a transparent side panel and an upgrade-friendly interior.",
+    "image": "https://m.media-amazon.com/images/I/51ehNZdWGPL._SS1000_.jpg"
   },
   {
     "id": 4,
-    "name": "NVIDIA RTX 4060",
-    "category": "Parts",
-    "description": "8GB graphics card",
-    "price": 52000,
-    "image": "https://images.unsplash.com/photo-1591488320449-011701bb6704?w=600"
+    "name": "ASUS Dual GeForce RTX 4070 12GB",
+    "category": "Components",
+    "price": 85000,
+    "badge": "GRAPHICS CARD",
+    "description": "An NVIDIA GeForce RTX 4070 graphics card with 12GB of GDDR6X memory, designed for high-performance gaming.",
+    "image": "https://img.overclockers.co.uk/images/GX-49B-AS/e33c331d8f05a25a9a94b9ecd421af5b.jpg"
   },
   {
     "id": 5,
-    "name": "AMD Ryzen 7 5800X",
-    "category": "Parts",
-    "description": "8-core desktop processor",
+    "name": "AMD Ryzen 5 5600X Processor",
+    "category": "Components",
     "price": 32000,
-    "image": "https://images.unsplash.com/photo-1555617981-dac3880eac6e?w=600"
+    "badge": "PROCESSOR",
+    "description": "A capable six-core desktop processor suitable for gaming and everyday productivity.",
+    "image": "https://api.e-server.com.ua/storage/233204/rs/U0472357_big___rs_1200_1200.jpg"
   },
   {
     "id": 6,
-    "name": "Corsair 16GB RAM",
-    "category": "Parts",
-    "description": "DDR4 memory kit",
-    "price": 9500,
-    "image": "https://images.unsplash.com/photo-1562976540-1502c2145186?w=600"
+    "name": "Corsair Vengeance RGB DDR5 32GB",
+    "category": "Components",
+    "price": 14500,
+    "badge": "RGB MEMORY",
+    "description": "A dual-channel DDR5 memory kit with customizable RGB lighting and a stylish black heat spreader.",
+    "image": "https://img.pchome.com.tw/cs/items/DRAC0LA900JID88/000001_1764666298.jpg"
   },
   {
     "id": 7,
-    "name": "Samsung 1TB SSD",
-    "category": "Parts",
-    "description": "Fast NVMe storage",
+    "name": "Samsung 990 EVO 1TB NVMe SSD",
+    "category": "Components",
     "price": 12500,
-    "image": "https://images.unsplash.com/photo-1597872200969-2b65d56bd16b?w=600"
+    "badge": "STORAGE",
+    "description": "A high-speed NVMe solid-state drive designed for fast game loading and file transfers.",
+    "image": "https://media.ldlc.com/r1600/ld/products/00/06/10/21/LD0006102198.jpg"
   },
   {
     "id": 8,
-    "name": "PlayStation 5",
-    "category": "Console",
-    "description": "Sony gaming console",
+    "name": "Sony PlayStation 5 Slim",
+    "category": "Consoles",
     "price": 85000,
-    "image": "https://images.unsplash.com/photo-1606813907291-d86efa9b94db?w=600"
-  },
+    "badge": "CONSOLE",
+    "description": "A compact current-generation PlayStation console with fast loading and immersive gaming.",
+    "image": "https://content.abt.com/image.php/eb4b839130df7fa067a0555ccdc92637?canvas=&ck=1&height=750&image=%2Fimages%2Fproducts%2FBDP_Images%2Fsony-ps5-gaming-console-1000039671-with-dualsense-controller.jpg&width=750"  },
   {
     "id": 9,
-    "name": "Xbox Series X",
-    "category": "Console",
-    "description": "Microsoft gaming console",
+    "name": "Xbox Series X 1TB",
+    "category": "Consoles",
     "price": 82000,
-    "image": "https://images.unsplash.com/photo-1621259182978-fbf93132d53d?w=600"
+    "badge": "CONSOLE",
+    "description": "A powerful home gaming console designed for high-resolution gaming and quick loading.",
+    "image": "https://www.firstshop.co.za/cdn/shop/products/rrt-00012-other-accessories-34939150139556.jpg?v=1664277261&width=1214"
   },
   {
     "id": 10,
     "name": "Nintendo Switch OLED",
-    "category": "Console",
-    "description": "Portable gaming console",
+    "category": "Consoles",
     "price": 48000,
-    "image": "https://images.unsplash.com/photo-1578303512597-81e6cc155b3e?w=600"
+    "badge": "PORTABLE",
+    "description": "A versatile handheld console featuring a vibrant OLED screen and detachable Joy-Con controllers.",
+    "image": "https://www.pbtech.co.nz/imgprod/G/A/GAMNTD1012__2.jpg?h=1107414667"
   },
   {
     "id": 11,
-    "name": "Gaming Keyboard",
+    "name": "Logitech G PRO RGB TKL Keyboard",
     "category": "Accessories",
-    "description": "RGB mechanical keyboard",
-    "price": 6500,
-    "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=600"
+    "price": 18500,
+    "badge": "KEYBOARD",
+    "description": "A compact mechanical gaming keyboard featuring customizable RGB lighting and a tournament-ready design.",
+    "image": "https://img.pchome.com.tw/cs/items/DSBC41A900G9EIH/000007_1689826935.jpg"
   },
   {
     "id": 12,
-    "name": "Gaming Headset",
+    "name": "HyperX Cloud III Gaming Headset",
     "category": "Accessories",
-    "description": "Over-ear gaming headset",
-    "price": 4500,
-    "image": "https://images.unsplash.com/photo-1599669454699-248893623440?w=600"
+    "price": 12500,
+    "badge": "HEADSET",
+    "description": "A comfortable over-ear gaming headset designed for immersive sound and clear communication.",
+    "image": "https://media-cdn.bnn.in.th/304722/Hyper-X-Gaming-Headset-Cloud-III-Red-1-square_medium.jpg"
   }
 ]
