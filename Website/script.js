@@ -2,7 +2,7 @@ $(() => {
   // ARROW FUNCTION: Keeps the code shorter and runs after the page has loaded.
   let products = [];
   let activeProduct = null;
-  let category = "";
+  let category = "All";
   let currentIndex = 0;
   let currentList = [];
   let toastTimer;
@@ -67,7 +67,7 @@ $(() => {
 
     let list = products.filter(
       (p) =>
-        p.category === category &&
+        (!category || category==="All" || p.category === category) &&
         `${p.name} ${p.description} ${p.category}`.toLowerCase().includes(term),
     );
 
@@ -87,7 +87,13 @@ $(() => {
 
     currentList = getFilteredProducts();
     $("#productCount").text(currentList.length);
-
+    $("#showcaseTitle").text(
+        category === "All"
+        ? "All Products"
+        : category === "PC"
+        ? "Gaming PCs"
+        : category,
+      );
     if (!currentList.length) {
       $("#productShowcase").hide();
       $("#wheelEmpty").show().html(`
@@ -331,6 +337,7 @@ $(() => {
       renderWishlist();
       renderCart();
       $("#productCount").text(products.length);
+      renderShowcase();
     })
     .fail(() => {
       // AJAX ERROR: Displays a message if the product file cannot be loaded.
@@ -342,8 +349,13 @@ $(() => {
     });
 
   // JQUERY EVENT HANDLING: Detects which category button the user clicks.
-  $("#categoryFilters").on("click", ".filter-btn", (e) => {
-    selectCategory($(e.currentTarget).data("category"));
+  $("#categoryFilters").on("click", ".filter-btn", function () {
+    const nextCategory = $(this).data("category");
+    category = nextCategory;
+    $(".filter-btn").removeClass("active");
+    $(this).addClass("active");
+    index = 0;
+    renderShowcase();
   });
 
   // JQUERY EVENT HANDLING: Refreshes products when search text changes.
